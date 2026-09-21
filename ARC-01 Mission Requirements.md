@@ -46,7 +46,7 @@ ARC-01 shall demonstrate that a water-based micro-resistojet propulsion system c
 
 Arc-01 achieves minimum success if the team: 
 
-* - Produces a complete propulsion-system design.
+* Produces a complete propulsion-system design.
 - Manufactures or assembles the primary propulsion components.
 - Demonstrates controlled heating and vaporization of water.
 - Records pressure, temperature, and electrical-power data during testing.
@@ -88,7 +88,11 @@ The following terms are used throughout this document:
 ---
 ## 6. System-Level Requirements
 
-h
+| ID          | Requirement | Responsible Team    | Verification                 |
+| ----------- | ----------- | ------------------- | ---------------------------- |
+| ARC-SYS-001 |             | Structures          | Inspection                   |
+| ARC-SYS-002 | D           | Structures          | Measurement                  |
+| ARC-SYS-003 |             | Payload, Structures | CAD analysis and Measurement |
 
 ---
 ## 7. Payload and Propulsion Requirements
